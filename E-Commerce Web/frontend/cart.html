@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Suit Store</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="cart-header">
+    <h1>Your Shopping Cart</h1>
+    <p>Total Items: <span id="cart-count">0</span></p>
+  </header>
+
+  <!-- Main Container -->
+  <main class="cart-container">
+    
+    <!-- Cart Items Section -->
+    <section class="cart-items" id="cartItems">
+      <!-- JS will populate suits here -->
+    </section>
+
+    <!-- Summary Section -->
+    <aside class="cart-summary">
+      <h2>Order Summary</h2>
+      <div class="summary-row">
+        <span>Subtotal:</span>
+        <span id="subtotal">₹0</span>
+      </div>
+      <div class="summary-row">
+        <span>Tax (5%):</span>
+        <span id="tax">₹0</span>
+      </div>
+      <div class="summary-row total">
+        <strong>Total:</strong>
+        <strong id="total">₹0</strong>
+      </div>
+
+      <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+      <a href="index.html" class="continue-btn">← Continue Shopping</a>
+    </aside>
+  </main>
+
+  <script src="cart.js"></script>
+</body>
+</html>
